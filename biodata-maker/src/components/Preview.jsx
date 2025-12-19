@@ -2,6 +2,8 @@ import { useRef, useState } from 'react';
 import Template1 from './Templates/Template1';
 import Template2 from './Templates/Template2';
 import Template3 from './Templates/Template3';
+import TemplatePrestige from './Templates/TemplatePrestige';
+import TemplateRoyal from './Templates/TemplateRoyal';
 import { generatePDF } from '../utils/pdfGenerator';
 
 const Preview = ({ formData, selectedTemplate, onPrev }) => {
@@ -9,6 +11,8 @@ const Preview = ({ formData, selectedTemplate, onPrev }) => {
   const previewRef = useRef(null);
 
   const templates = {
+    royal: TemplateRoyal,
+    prestige: TemplatePrestige,
     template1: Template1,
     template2: Template2,
     template3: Template3

@@ -7,7 +7,7 @@ import Preview from './components/Preview';
 
 function App() {
   const [step, setStep] = useState(0);
-  const [selectedTemplate, setSelectedTemplate] = useState('template1');
+  const [selectedTemplate, setSelectedTemplate] = useState('royal');
   const [formData, setFormData] = useState({
     personal: {
       name: '',
